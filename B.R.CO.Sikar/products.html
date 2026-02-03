@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - B.R. Company, Sikar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>B.R. Company, Sikar</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="theme-switcher">
+                <button class="btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <div class="cart-icon" onclick="showCart()" id="cart-section">
+                <span id="cart-count">0</span>
+                🛒
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h2>Our Products</h2>
+                <p>We offer a wide range of hardware and building materials to meet all your needs.</p>
+                <div class="products">
+                    <div class="product-category">
+                        <a href="product-detail.html?name=Cement&price=100"><img src="media/cemet.webp" alt="Cement"></a>
+                        <h3>Cement</h3>
+                        <p>High-quality cement for construction.</p>
+                        <div class="product-actions">
+                            <button class="btn" onclick="addToCart('Cement', 100)">Add to Cart</button>
+                            <button class="btn" onclick="buyNow('Cement')">Buy Now</button>
+                        </div>
+                    </div>
+                    <div class="product-category">
+                        <a href="product-detail.html?name=Iron&price=150"><img src="media/shopping.webp" alt="Iron"></a>
+                        <h3>Iron</h3>
+                        <p>Durable iron materials for building.</p>
+                        <div class="product-actions">
+                            <button class="btn" onclick="addToCart('Iron', 150)">Add to Cart</button>
+                            <button class="btn" onclick="buyNow('Iron')">Buy Now</button>
+                        </div>
+                    </div>
+                    <div class="product-category">
+                        <a href="product-detail.html?name=Steel&price=200"><img src="media/shopping.webp" alt="Steel"></a>
+                        <h3>Steel</h3>
+                        <p>Strong steel products for various uses.</p>
+                        <div class="product-actions">
+                            <button class="btn" onclick="addToCart('Steel', 200)">Add to Cart</button>
+                            <button class="btn" onclick="buyNow('Steel')">Buy Now</button>
+                        </div>
+                    </div>
+                    <div class="product-category">
+                        <a href="product-detail.html?name=Pipes&price=50"><img src="media/pipes.webp" alt="Pipes"></a>
+                        <h3>Pipes</h3>
+                        <p>Pipes for plumbing and more.</p>
+                        <div class="product-actions">
+                            <button class="btn" onclick="addToCart('Pipes', 50)">Add to Cart</button>
+                            <button class="btn" onclick="buyNow('Pipes')">Buy Now</button>
+                        </div>
+                    </div>
+                    <div class="product-category">
+                        <a href="product-detail.html?name=Paints&price=80"><img src="media/shopping.webp" alt="Paints"></a>
+                        <h3>Paints</h3>
+                        <p>Quality paints for interiors and exteriors.</p>
+                        <div class="product-actions">
+                            <button class="btn" onclick="addToCart('Paints', 80)">Add to Cart</button>
+                            <button class="btn" onclick="buyNow('Paints')">Buy Now</button>
+                        </div>
+                    </div>
+                    <div class="product-category">
+                        <a href="product-detail.html?name=Electrical Items&price=120"><img src="media/shopping.webp" alt="Electrical Items"></a>
+                        <h3>Electrical Items</h3>
+                        <p>Electrical supplies and fittings.</p>
+                        <div class="product-actions">
+                            <button class="btn" onclick="addToCart('Electrical Items', 120)">Add to Cart</button>
+                            <button class="btn" onclick="buyNow('Electrical Items')">Buy Now</button>
+                        </div>
+                    </div>
+                    <div class="product-category">
+                        <a href="product-detail.html?name=Tools&price=90"><img src="media/shopping.webp" alt="Tools"></a>
+                        <h3>Tools</h3>
+                        <p>Hand tools and equipment.</p>
+                        <div class="product-actions">
+                            <button class="btn" onclick="addToCart('Tools', 90)">Add to Cart</button>
+                            <button class="btn" onclick="buyNow('Tools')">Buy Now</button>
+                        </div>
+                    </div>
+                    <div class="product-category">
+                        <a href="product-detail.html?name=Sanitary Items&price=70"><img src="media/shopping.webp" alt="Sanitary Items"></a>
+                        <h3>Sanitary Items</h3>
+                        <p>Bathroom and sanitary products.</p>
+                        <div class="product-actions">
+                            <button class="btn" onclick="addToCart('Sanitary Items', 70)">Add to Cart</button>
+                            <button class="btn" onclick="buyNow('Sanitary Items')">Buy Now</button>
+                        </div>
+                    </div>
+                    <div class="product-category">
+                        <a href="product-detail.html?name=Other Building Materials&price=110"><img src="media/shopping.webp" alt="Other Building Materials"></a>
+                        <h3>Other Building Materials</h3>
+                        <p>Additional materials for construction.</p>
+                        <div class="product-actions">
+                            <button class="btn" onclick="addToCart('Other Building Materials', 110)">Add to Cart</button>
+                            <button class="btn" onclick="buyNow('Other Building Materials')">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 B.R. Company, Sikar. Owner: Ramswarup Saini. Address: Piprali Road, Bypass, Sikar, Rajasthan. Mobile: 9772923614</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation - B.R. Company, Sikar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>B.R. Company, Sikar</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="orders.html">My Orders</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="theme-switcher">
+                <button class="btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <div class="cart-icon" onclick="showCart()" id="cart-section">
+                <span id="cart-count">0</span>
+                🛒
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="order-confirmation">
+                    <h2>🎉 Order Confirmed!</h2>
+                    <div class="confirmation-details">
+                        <p><strong>Thank you for your order!</strong></p>
+                        <p>Your order has been successfully placed and will be processed soon.</p>
+                        <p>You can track your order status in the "My Orders" section.</p>
+                        <p><strong>Order ID:</strong> <span id="confirmation-order-id"></span></p>
+                        <p><strong>Payment Method:</strong> <span id="confirmation-payment-method"></span></p>
+                    </div>
+                    <div class="confirmation-actions">
+                        <a href="orders.html" class="btn">View My Orders</a>
+                        <a href="index.html" class="btn">Continue Shopping</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 B.R. Company, Sikar. Owner: Ramswarup Saini. Address: Piprali Road, Bypass, Sikar, Rajasthan. Mobile: 9772923614</p>
+        </div>
+    </footer>
+</body>
+</html>

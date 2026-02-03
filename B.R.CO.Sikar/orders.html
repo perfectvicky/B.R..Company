@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order History - B.R. Company, Sikar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>B.R. Company, Sikar</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="orders.html">My Orders</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="theme-switcher">
+                <button class="btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <div class="cart-icon" onclick="showCart()" id="cart-section">
+                <span id="cart-count">0</span>
+                🛒
+            </div>
+
+            <div class="theme-switcher">
+                <button class="btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <div class="cart-icon" onclick="showCart()" id="cart-section">
+                <span id="cart-count">0</span>
+                🛒
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h2>Your Order History</h2>
+                <div id="orders-list">
+                    <!-- Orders will be populated here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 B.R. Company, Sikar. Owner: Ramswarup Saini. Address: Piprali Road, Bypass, Sikar, Rajasthan. Mobile: 9772923614</p>
+        </div>
+    </footer>
+</body>
+</html>

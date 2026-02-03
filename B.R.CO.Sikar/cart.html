@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - B.R. Company, Sikar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>B.R. Company, Sikar</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="orders.html">My Orders</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="theme-switcher">
+                <button class="btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <div class="cart-icon" onclick="showCart()" id="cart-section">
+                <span id="cart-count">0</span>
+                🛒
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h2>Your Shopping Cart</h2>
+                <div id="cart-items">
+                    <!-- Cart items will be populated here -->
+                </div>
+                <div id="cart-total" class="cart-total">
+                    <!-- Total will be shown here -->
+                </div>
+
+                <div id="checkout-form" class="checkout-form" style="display: none;">
+                    <h3>Checkout Details</h3>
+                    <form id="order-form">
+                        <div class="form-group">
+                            <label for="delivery-address">Delivery Address:</label>
+                            <textarea id="delivery-address" name="delivery-address" placeholder="Enter your full location for shipping" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="order-quantity">Quantity:</label>
+                            <input type="number" id="order-quantity" name="order-quantity" min="1" placeholder="Specify how many units you would like to order" required>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn" onclick="cancelCheckout()">Cancel</button>
+                            <button type="submit" class="btn">Confirm Order</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="cart-actions">
+                    <button class="btn" onclick="clearCart()">Clear Cart</button>
+                    <button class="btn" onclick="showCheckout()">Proceed to Checkout</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 B.R. Company, Sikar. Owner: Ramswarup Saini. Address: Piprali Road, Bypass, Sikar, Rajasthan. Mobile: 9772923614</p>
+        </div>
+    </footer>
+</body>
+</html>

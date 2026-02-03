@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - B.R. Company, Sikar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="media/Copilot_20260125_232429.png" alt="B.R. Company, Sikar Logo" class="img-fluid">
+            </div>
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">≡</button>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="orders.html">My Orders</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="theme-switcher">
+                    <button class="btn" onclick="toggleTheme()">🌙</button>
+                </div>
+                <div class="cart-icon" onclick="showCart()" id="cart-section">
+                    <span id="cart-count">0</span>
+                    🛒
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="product-detail">
+                    <div class="product-image">
+                        <img id="product-image" src="media/shopping.webp" alt="Product Image">
+                    </div>
+                    <div class="product-info">
+                        <h2 id="product-name">Product Name</h2>
+                        <p id="product-description">Detailed description of the product goes here. This section provides comprehensive information about the product's features, specifications, and benefits.</p>
+                        <div class="product-price">
+                            <span id="product-price">₹0</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn" id="add-to-cart-btn">Add to Cart</button>
+                            <button class="btn" id="buy-now-btn">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/9772923614" class="whatsapp-btn" target="_blank" aria-label="Contact us on WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 B.R. Company, Sikar. Owner: Ramswarup Saini. Address: Piprali Road, Bypass, Sikar, Rajasthan. Mobile: 9772923614</p>
+        </div>
+    </footer>
+
+    <script>
+        // Get URL parameters
+        const urlParams = new URLSearchParams(window.location.search);
+        const productName = urlParams.get('name');
+        const productPrice = parseInt(urlParams.get('price'));
+
+        // Update product details
+        document.getElementById('product-name').textContent = productName;
+        document.getElementById('product-price').textContent = '₹' + productPrice;
+
+        // Set product image based on name
+        const imageMap = {
+            'Cement': 'media/cemet.webp',
+            'Iron': 'media/shopping.webp',
+            'Steel': 'media/shopping.webp',
+            'Pipes': 'media/pipes.webp',
+            'Paints': 'media/shopping.webp',
+            'Electrical Items': 'media/shopping.webp',
+            'Tools': 'media/shopping.webp',
+            'Sanitary Items': 'media/shopping.webp',
+            'Other Building Materials': 'media/shopping.webp'
+        };
+        document.getElementById('product-image').src = imageMap[productName] || 'media/shopping.webp';
+
+        // Set product description based on name
+        const descriptionMap = {
+            'Cement': 'High-quality cement for all your construction needs. Our cement is sourced from trusted manufacturers and provides excellent strength and durability for residential and commercial projects.',
+            'Iron': 'Durable iron materials for building. Our iron products are perfect for structural work and provide long-lasting support for your construction projects.',
+            'Steel': 'Strong steel products for various uses. Our steel materials offer superior strength and are ideal for heavy-duty applications in construction and manufacturing.',
+            'Pipes': 'Pipes for plumbing and more. Our pipes are made from high-quality materials and are suitable for water supply, drainage, and other plumbing applications.',
+            'Paints': 'Quality paints for interiors and exteriors. Our paints provide excellent coverage, durability, and a wide range of colors to suit your decorating needs.',
+            'Electrical Items': 'Electrical supplies and fittings. Our electrical products are safe, reliable, and meet all industry standards for residential and commercial use.',
+            'Tools': 'Hand tools and equipment. Our tools are designed for professional use and provide the reliability and precision you need for your projects.',
+            'Sanitary Items': 'Bathroom and sanitary products. Our sanitary items are made from high-quality materials and offer both functionality and style for your bathroom.',
+            'Other Building Materials': 'Additional materials for construction. Our comprehensive range of building materials ensures you have everything you need for your project.'
+        };
+        document.getElementById('product-description').textContent = descriptionMap[productName] || 'Detailed description of the product goes here. This section provides comprehensive information about the product\'s features, specifications, and benefits.';
+
+        // Set up button event listeners
+        document.getElementById('add-to-cart-btn').onclick = () => addToCart(productName, productPrice);
+        document.getElementById('buy-now-btn').onclick = () => buyNow(productName);
+
+        // Initialize cart display
+        updateCartDisplay();
+    </script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - B.R. Company, Sikar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>B.R. Company, Sikar</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="theme-switcher">
+                <button class="btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <div class="cart-icon" onclick="showCart()" id="cart-section">
+                <span id="cart-count">0</span>
+                🛒
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us for all your hardware needs.</p>
+                <div>
+                    <h3>Address</h3>
+                    <p>Piprali Road, Bypass, Sikar, Rajasthan</p>
+                    <p>Coordinates: 27.6265394, 75.1739188</p>
+                    <h4>Location Screenshot</h4>
+                    <img src="media/Screenshot 2026-02-01 203037.png" alt="Company Location Screenshot" style="max-width: 100%; height: auto;">
+                    <h4>Location Video</h4>
+                    <video controls style="max-width: 100%; height: auto;">
+                        <source src="media/Recording 2026-02-01 203319.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div>
+                    <h3>Mobile Number</h3>
+                    <p><a href="tel:9772923614">9772923614</a></p>
+                </div>
+                <div>
+                    <h3>WhatsApp</h3>
+                    <p><a href="https://wa.me/9772923614">Chat on WhatsApp</a></p>
+                </div>
+                <div>
+                    <h3>Location</h3>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.5!2d75.1739188!3d27.6265394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1sg6pD7TkyAa2rmqvbI095kQ!2e0!6shttps%3A%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-9.863100492411633%26panoid%3Dg6pD7TkyAa2rmqvbI095kQ%26yaw%3D351.61665047322253!7i16384!8i8192!4f13.1!3m3!1m2!1s0x0%3A0x0!2e0!5e0!3m2!1sen!2sin!4v1234567890!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="contact-form">
+                    <h3>Send us a message</h3>
+                    <form action="#" method="post">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 B.R. Company, Sikar. Owner: Ramswarup Saini. Address: Piprali Road, Bypass, Sikar, Rajasthan. Mobile: 9772923614</p>
+        </div>
+    </footer>
+</body>
+</html>
